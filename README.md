@@ -41,3 +41,17 @@ When a football event occurs, Game Moment creates an X draft and an Instagram St
 
 - [Game Moment POC spec](docs/game_moment_poc.md)
 - [Release log](docs/releases.md)
+
+## Run the app
+
+1. Install the runtime dependency:
+   `python3 -m pip install -r requirements.txt`
+2. Start the demo:
+   `streamlit run app.py`
+3. Open the local Streamlit URL and use the replay controls to step through the sample match.
+
+The app stores local runtime state in `runtime/game_moment.db`, which is safe to delete between demo runs.
+
+## Run tests
+
+`python3 -m pytest -q`

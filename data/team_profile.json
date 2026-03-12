@@ -1,0 +1,16 @@
+{
+  "team_name": "Home FC",
+  "voice": "fast, factual, club-safe",
+  "social_hashtag": "#HomeFC",
+  "reviewer_name": "local_operator",
+  "banned_phrases": [
+    "crushed",
+    "humiliated",
+    "violence"
+  ],
+  "asset_templates": {
+    "goal": "story_template_goal_v1",
+    "milestone": "story_template_milestone_v1",
+    "sensitive_event": "story_template_sensitive_v1"
+  }
+}

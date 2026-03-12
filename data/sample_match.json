@@ -1,0 +1,74 @@
+{
+  "match_id": "match_001",
+  "events": [
+    {
+      "match_id": "match_001",
+      "event_id": "evt_1000",
+      "event_type": "kickoff",
+      "timestamp": "2026-03-12T18:00:00Z",
+      "team": "Home FC",
+      "score_state": "0-0",
+      "competition": "Demo League",
+      "minute": 0,
+      "context_tags": ["opening_phase"]
+    },
+    {
+      "match_id": "match_001",
+      "event_id": "evt_1001",
+      "event_type": "goal",
+      "timestamp": "2026-03-12T18:22:00Z",
+      "team": "Home FC",
+      "player": "Alex Forward",
+      "score_state": "1-0",
+      "competition": "Demo League",
+      "minute": 22,
+      "context_tags": ["lead_change"]
+    },
+    {
+      "match_id": "match_001",
+      "event_id": "evt_1002",
+      "event_type": "player_milestone",
+      "timestamp": "2026-03-12T18:39:00Z",
+      "team": "Home FC",
+      "player": "Jordan Captain",
+      "score_state": "1-0",
+      "competition": "Demo League",
+      "minute": 39,
+      "context_tags": ["100th_appearance", "milestone"]
+    },
+    {
+      "match_id": "match_001",
+      "event_id": "evt_1003",
+      "event_type": "red_card",
+      "timestamp": "2026-03-12T19:01:00Z",
+      "team": "Away United",
+      "player": "Morgan Defender",
+      "score_state": "1-0",
+      "competition": "Demo League",
+      "minute": 61,
+      "context_tags": ["disciplinary"]
+    },
+    {
+      "match_id": "match_001",
+      "event_id": "evt_1001",
+      "event_type": "goal",
+      "timestamp": "2026-03-12T19:02:00Z",
+      "team": "Home FC",
+      "player": "Alex Forward",
+      "score_state": "1-0",
+      "competition": "Demo League",
+      "minute": 62,
+      "context_tags": ["duplicate_feed"]
+    },
+    {
+      "match_id": "match_001",
+      "event_id": "evt_1004",
+      "event_type": "goal",
+      "timestamp": "2026-03-12T19:10:00Z",
+      "score_state": "2-0",
+      "competition": "Demo League",
+      "minute": 70,
+      "context_tags": ["malformed_payload"]
+    }
+  ]
+}
